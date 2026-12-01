@@ -15,17 +15,17 @@ FONT = "C:/Windows/Fonts/bahnschrift.ttf"
 
 LIVE = [
     {"id": "demo-live-1", "name": "Lantea Test Live 1", "code": "L1", "color": (34, 120, 140),
-     "url": "https://cph-p2p-msl.akamaized.net/hls/live/2000341/test/master.m3u8",
-     "credit": "Akamai public HLS live test stream", "titles": ["Live Test Signal", "Continuous Live Feed", "Live Stream Check"]},
-    {"id": "demo-live-2", "name": "Lantea Test Live 2", "code": "L2", "color": (120, 80, 160),
      "url": "https://demo.unified-streaming.com/k8s/live/stable/live.isml/.m3u8",
-     "credit": "Unified Streaming public live demo", "titles": ["Live Clock", "Live Demo Feed", "Studio Clock"]},
+     "credit": "Unified Streaming public live demo stream", "titles": ["Live Clock", "Live Demo Feed", "Studio Clock"]},
+    {"id": "demo-live-2", "name": "Lantea Test Live 2", "code": "L2", "color": (120, 80, 160),
+     "url": "https://demo.unified-streaming.com/k8s/live/stable/scte35.isml/.m3u8",
+     "credit": "Unified Streaming public live demo stream (720p)", "titles": ["Live Test Signal", "Continuous Live Feed", "Live Stream Check"]},
     {"id": "demo-live-3", "name": "Lantea Test HLS", "code": "H1", "color": (40, 140, 100),
-     "url": "https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8",
-     "credit": "Apple HLS example stream (bipbop 16:9)", "titles": ["Adaptive Bitrate Test", "Picture and Sound Test", "Bitrate Ladder"]},
-    {"id": "demo-live-4", "name": "Lantea Test fMP4", "code": "F4", "color": (200, 120, 60),
-     "url": "https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8",
-     "credit": "Apple HLS advanced example stream (fMP4)", "titles": ["Advanced HLS Test", "Multi-Audio Test", "fMP4 Segment Test"]},
+     "url": "https://test-streams.mux.dev/test_001/stream.m3u8",
+     "credit": "Mux public HLS test stream", "titles": ["Adaptive Bitrate Test", "Picture and Sound Test", "Bitrate Ladder"]},
+    {"id": "demo-live-4", "name": "Lantea Test HLS 2", "code": "H2", "color": (200, 120, 60),
+     "url": "https://test-streams.mux.dev/pts_shift/master.m3u8",
+     "credit": "Mux public HLS test stream", "titles": ["Timestamp Test", "Stream Continuity Test", "Segment Test"]},
 ]
 MOVIES = [
     {"name": "Big Buck Bunny", "group": "Open Movies", "year": "2008", "colors": [(40, 90, 40), (230, 200, 90)],

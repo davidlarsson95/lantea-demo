@@ -11,10 +11,10 @@ In Lantea: **Add M3U playlist**, enter the playlist URL. The guide URL is option
 
 ## Sources and credits
 
-- **Lantea Test Live 1**: Akamai public HLS live test stream — https://cph-p2p-msl.akamaized.net/hls/live/2000341/test/master.m3u8
-- **Lantea Test Live 2**: Unified Streaming public live demo — https://demo.unified-streaming.com/k8s/live/stable/live.isml/.m3u8
-- **Lantea Test HLS**: Apple HLS example stream (bipbop 16:9) — https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
-- **Lantea Test fMP4**: Apple HLS advanced example stream (fMP4) — https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+- **Lantea Test Live 1**: Unified Streaming public live demo stream — https://demo.unified-streaming.com/k8s/live/stable/live.isml/.m3u8
+- **Lantea Test Live 2**: Unified Streaming public live demo stream (720p) — https://demo.unified-streaming.com/k8s/live/stable/scte35.isml/.m3u8
+- **Lantea Test HLS**: Mux public HLS test stream — https://test-streams.mux.dev/test_001/stream.m3u8
+- **Lantea Test HLS 2**: Mux public HLS test stream — https://test-streams.mux.dev/pts_shift/master.m3u8
 - **Big Buck Bunny** (2008): (c) Blender Foundation, www.bigbuckbunny.org, CC BY 3.0; HLS copy by Mux test streams — https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
 - **Tears of Steel** (2012): (c) Blender Foundation, mango.blender.org, CC BY 3.0; HLS copy by Unified Streaming demo — https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
 - **Sintel (Trailer)** (2010): (c) Blender Foundation, durian.blender.org, CC BY 3.0 — https://download.blender.org/durian/trailer/sintel_trailer-720p.mp4
